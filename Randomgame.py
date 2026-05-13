@@ -37,3 +37,13 @@ def main():
             print(Fore.LIGHTCYAN_EX+"="*35)
 
 main()
+while True:
+    p = input("Do you want to play again?(Yes/No)\n")
+
+    if p == "Yes":
+        main()
+    elif p == "No":
+        print("Thank You for playing")
+        break
+    else:
+        print("Enter Correctly! Type Yes or No only.") 
