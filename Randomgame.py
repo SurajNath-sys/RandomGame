@@ -3,7 +3,7 @@ from colorama import Fore,Style,init
 init(autoreset=True)
 
 print(Fore.LIGHTCYAN_EX + "="*35)
-print(Fore.MAGENTA + "WELCOME TO LUCKY DRAW")
+print(Fore.MAGENTA + "WELCOME TO LUCK ROLL")
 print(Fore.LIGHTCYAN_EX + "="*35)
 
 def loading():
