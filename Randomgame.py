@@ -5,7 +5,6 @@ init(autoreset=True)
 print(Fore.LIGHTCYAN_EX + "="*35)
 print(Fore.MAGENTA + "WELCOME TO LUCK ROLL")
 print(Fore.LIGHTCYAN_EX + "="*35)
-
 def loading():
     for i in range(2):
         for j in range(3):
